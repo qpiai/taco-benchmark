@@ -1,0 +1,367 @@
+{
+  "codebase_version": "v3.0",
+  "fps": 10,
+  "features": {
+    "observation.state": {
+      "dtype": "float32",
+      "shape": [
+        6
+      ],
+      "names": [
+        "left_grip_x",
+        "left_grip_y",
+        "left_grip_z",
+        "right_grip_x",
+        "right_grip_y",
+        "right_grip_z"
+      ]
+    },
+    "action": {
+      "dtype": "float32",
+      "shape": [
+        3
+      ],
+      "names": [
+        "main_hand_dpos_x",
+        "main_hand_dpos_y",
+        "main_hand_dpos_z"
+      ]
+    },
+    "observation.left_hand_seen": {
+      "dtype": "bool",
+      "shape": [
+        1
+      ],
+      "names": [
+        "left_hand_seen"
+      ]
+    },
+    "observation.right_hand_seen": {
+      "dtype": "bool",
+      "shape": [
+        1
+      ],
+      "names": [
+        "right_hand_seen"
+      ]
+    },
+    "observation.left_wrist_pos": {
+      "dtype": "float32",
+      "shape": [
+        3
+      ],
+      "names": [
+        "left_wrist_x",
+        "left_wrist_y",
+        "left_wrist_z"
+      ]
+    },
+    "observation.right_wrist_pos": {
+      "dtype": "float32",
+      "shape": [
+        3
+      ],
+      "names": [
+        "right_wrist_x",
+        "right_wrist_y",
+        "right_wrist_z"
+      ]
+    },
+    "observation.left_hand_joints": {
+      "dtype": "float32",
+      "shape": [
+        63
+      ],
+      "names": [
+        "left_00_wrist_x",
+        "left_00_wrist_y",
+        "left_00_wrist_z",
+        "left_01_thumb_mcp_x",
+        "left_01_thumb_mcp_y",
+        "left_01_thumb_mcp_z",
+        "left_02_thumb_pip_x",
+        "left_02_thumb_pip_y",
+        "left_02_thumb_pip_z",
+        "left_03_thumb_dip_x",
+        "left_03_thumb_dip_y",
+        "left_03_thumb_dip_z",
+        "left_04_thumb_tip_x",
+        "left_04_thumb_tip_y",
+        "left_04_thumb_tip_z",
+        "left_05_index_mcp_x",
+        "left_05_index_mcp_y",
+        "left_05_index_mcp_z",
+        "left_06_index_pip_x",
+        "left_06_index_pip_y",
+        "left_06_index_pip_z",
+        "left_07_index_dip_x",
+        "left_07_index_dip_y",
+        "left_07_index_dip_z",
+        "left_08_index_tip_x",
+        "left_08_index_tip_y",
+        "left_08_index_tip_z",
+        "left_09_middle_mcp_x",
+        "left_09_middle_mcp_y",
+        "left_09_middle_mcp_z",
+        "left_10_middle_pip_x",
+        "left_10_middle_pip_y",
+        "left_10_middle_pip_z",
+        "left_11_middle_dip_x",
+        "left_11_middle_dip_y",
+        "left_11_middle_dip_z",
+        "left_12_middle_tip_x",
+        "left_12_middle_tip_y",
+        "left_12_middle_tip_z",
+        "left_13_ring_mcp_x",
+        "left_13_ring_mcp_y",
+        "left_13_ring_mcp_z",
+        "left_14_ring_pip_x",
+        "left_14_ring_pip_y",
+        "left_14_ring_pip_z",
+        "left_15_ring_dip_x",
+        "left_15_ring_dip_y",
+        "left_15_ring_dip_z",
+        "left_16_ring_tip_x",
+        "left_16_ring_tip_y",
+        "left_16_ring_tip_z",
+        "left_17_pinky_mcp_x",
+        "left_17_pinky_mcp_y",
+        "left_17_pinky_mcp_z",
+        "left_18_pinky_pip_x",
+        "left_18_pinky_pip_y",
+        "left_18_pinky_pip_z",
+        "left_19_pinky_dip_x",
+        "left_19_pinky_dip_y",
+        "left_19_pinky_dip_z",
+        "left_20_pinky_tip_x",
+        "left_20_pinky_tip_y",
+        "left_20_pinky_tip_z"
+      ]
+    },
+    "observation.right_hand_joints": {
+      "dtype": "float32",
+      "shape": [
+        63
+      ],
+      "names": [
+        "right_00_wrist_x",
+        "right_00_wrist_y",
+        "right_00_wrist_z",
+        "right_01_thumb_mcp_x",
+        "right_01_thumb_mcp_y",
+        "right_01_thumb_mcp_z",
+        "right_02_thumb_pip_x",
+        "right_02_thumb_pip_y",
+        "right_02_thumb_pip_z",
+        "right_03_thumb_dip_x",
+        "right_03_thumb_dip_y",
+        "right_03_thumb_dip_z",
+        "right_04_thumb_tip_x",
+        "right_04_thumb_tip_y",
+        "right_04_thumb_tip_z",
+        "right_05_index_mcp_x",
+        "right_05_index_mcp_y",
+        "right_05_index_mcp_z",
+        "right_06_index_pip_x",
+        "right_06_index_pip_y",
+        "right_06_index_pip_z",
+        "right_07_index_dip_x",
+        "right_07_index_dip_y",
+        "right_07_index_dip_z",
+        "right_08_index_tip_x",
+        "right_08_index_tip_y",
+        "right_08_index_tip_z",
+        "right_09_middle_mcp_x",
+        "right_09_middle_mcp_y",
+        "right_09_middle_mcp_z",
+        "right_10_middle_pip_x",
+        "right_10_middle_pip_y",
+        "right_10_middle_pip_z",
+        "right_11_middle_dip_x",
+        "right_11_middle_dip_y",
+        "right_11_middle_dip_z",
+        "right_12_middle_tip_x",
+        "right_12_middle_tip_y",
+        "right_12_middle_tip_z",
+        "right_13_ring_mcp_x",
+        "right_13_ring_mcp_y",
+        "right_13_ring_mcp_z",
+        "right_14_ring_pip_x",
+        "right_14_ring_pip_y",
+        "right_14_ring_pip_z",
+        "right_15_ring_dip_x",
+        "right_15_ring_dip_y",
+        "right_15_ring_dip_z",
+        "right_16_ring_tip_x",
+        "right_16_ring_tip_y",
+        "right_16_ring_tip_z",
+        "right_17_pinky_mcp_x",
+        "right_17_pinky_mcp_y",
+        "right_17_pinky_mcp_z",
+        "right_18_pinky_pip_x",
+        "right_18_pinky_pip_y",
+        "right_18_pinky_pip_z",
+        "right_19_pinky_dip_x",
+        "right_19_pinky_dip_y",
+        "right_19_pinky_dip_z",
+        "right_20_pinky_tip_x",
+        "right_20_pinky_tip_y",
+        "right_20_pinky_tip_z"
+      ]
+    },
+    "observation.main_hand_is_right": {
+      "dtype": "bool",
+      "shape": [
+        1
+      ],
+      "names": [
+        "main_hand_is_right"
+      ]
+    },
+    "observation.object_pose": {
+      "dtype": "float32",
+      "shape": [
+        56
+      ],
+      "names": [
+        "obj0_pos_x",
+        "obj0_pos_y",
+        "obj0_pos_z",
+        "obj0_quat_x",
+        "obj0_quat_y",
+        "obj0_quat_z",
+        "obj0_quat_w",
+        "obj1_pos_x",
+        "obj1_pos_y",
+        "obj1_pos_z",
+        "obj1_quat_x",
+        "obj1_quat_y",
+        "obj1_quat_z",
+        "obj1_quat_w",
+        "obj2_pos_x",
+        "obj2_pos_y",
+        "obj2_pos_z",
+        "obj2_quat_x",
+        "obj2_quat_y",
+        "obj2_quat_z",
+        "obj2_quat_w",
+        "obj3_pos_x",
+        "obj3_pos_y",
+        "obj3_pos_z",
+        "obj3_quat_x",
+        "obj3_quat_y",
+        "obj3_quat_z",
+        "obj3_quat_w",
+        "obj4_pos_x",
+        "obj4_pos_y",
+        "obj4_pos_z",
+        "obj4_quat_x",
+        "obj4_quat_y",
+        "obj4_quat_z",
+        "obj4_quat_w",
+        "obj5_pos_x",
+        "obj5_pos_y",
+        "obj5_pos_z",
+        "obj5_quat_x",
+        "obj5_quat_y",
+        "obj5_quat_z",
+        "obj5_quat_w",
+        "obj6_pos_x",
+        "obj6_pos_y",
+        "obj6_pos_z",
+        "obj6_quat_x",
+        "obj6_quat_y",
+        "obj6_quat_z",
+        "obj6_quat_w",
+        "obj7_pos_x",
+        "obj7_pos_y",
+        "obj7_pos_z",
+        "obj7_quat_x",
+        "obj7_quat_y",
+        "obj7_quat_z",
+        "obj7_quat_w"
+      ]
+    },
+    "observation.object_tracked": {
+      "dtype": "bool",
+      "shape": [
+        8
+      ],
+      "names": [
+        "obj0_tracked",
+        "obj1_tracked",
+        "obj2_tracked",
+        "obj3_tracked",
+        "obj4_tracked",
+        "obj5_tracked",
+        "obj6_tracked",
+        "obj7_tracked"
+      ]
+    },
+    "is_first": {
+      "dtype": "bool",
+      "shape": [
+        1
+      ],
+      "names": [
+        "is_first"
+      ]
+    },
+    "is_last": {
+      "dtype": "bool",
+      "shape": [
+        1
+      ],
+      "names": [
+        "is_last"
+      ]
+    },
+    "timestamp": {
+      "dtype": "float32",
+      "shape": [
+        1
+      ],
+      "names": null
+    },
+    "frame_index": {
+      "dtype": "int64",
+      "shape": [
+        1
+      ],
+      "names": null
+    },
+    "episode_index": {
+      "dtype": "int64",
+      "shape": [
+        1
+      ],
+      "names": null
+    },
+    "index": {
+      "dtype": "int64",
+      "shape": [
+        1
+      ],
+      "names": null
+    },
+    "task_index": {
+      "dtype": "int64",
+      "shape": [
+        1
+      ],
+      "names": null
+    }
+  },
+  "total_episodes": 9504,
+  "total_frames": 96095,
+  "total_tasks": 9300,
+  "chunks_size": 1000,
+  "data_files_size_in_mb": 40,
+  "video_files_size_in_mb": 200,
+  "data_path": "data/chunk-{chunk_index:03d}/file-{file_index:03d}.parquet",
+  "video_path": null,
+  "robot_type": "human_hand_egocentric",
+  "splits": {
+    "train": "0:9504"
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "clip": "taco_cut_knife_bowl_20231020_268",
+    "action": "cut, knife, bowl",
+    "duration_s": 4.47,
+    "percentile": 30,
+    "path_err_mm": 27.2,
+    "pa_mpjpe_mm": 8.9,
+    "grasp_tiou": 0.4306,
+    "image": "docs/examples/taco_cut_knife_bowl_20231020_268.jpg",
+    "video": "docs/examples/taco_cut_knife_bowl_20231020_268.mp4",
+    "hand_path_video": "docs/hand_paths/taco_cut_knife_bowl_20231020_268.mp4"
+  },
+  {
+    "clip": "taco_brush_brush_helmet_20231027_012",
+    "action": "brush, brush, helmet",
+    "duration_s": 5.13,
+    "percentile": 50,
+    "path_err_mm": 33.4,
+    "pa_mpjpe_mm": 9.4,
+    "grasp_tiou": 0.9004,
+    "image": "docs/examples/taco_brush_brush_helmet_20231027_012.jpg",
+    "video": "docs/examples/taco_brush_brush_helmet_20231027_012.mp4",
+    "hand_path_video": "docs/hand_paths/taco_brush_brush_helmet_20231027_012.mp4"
+  },
+  {
+    "clip": "taco_skim_off_spatula_pan_20231006_024",
+    "action": "skim off, spatula, pan",
+    "duration_s": 4.07,
+    "percentile": 80,
+    "path_err_mm": 57.3,
+    "pa_mpjpe_mm": 7.7,
+    "grasp_tiou": 0.7855,
+    "image": "docs/examples/taco_skim_off_spatula_pan_20231006_024.jpg",
+    "video": "docs/examples/taco_skim_off_spatula_pan_20231006_024.mp4",
+    "hand_path_video": "docs/hand_paths/taco_skim_off_spatula_pan_20231006_024.mp4"
+  }
+]

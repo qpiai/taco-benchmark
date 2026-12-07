@@ -1,0 +1,6 @@
+method,training,pa_mpjpe_mm,mpjpe_rootrel_mm,source
+QpiAI Pro (not trained on TACO),none on TACO,9.3,22.2,this benchmark
+"CMR, trained on TACO",TACO,10.73,30.87,"Liu et al., TACO, CVPR 2024, Table 2"
+"MobRecon, trained on TACO",TACO,9.03,20.76,"Liu et al., TACO, CVPR 2024, Table 2"
+"CMR, trained on DexYCB only",DexYCB,13.53,39.54,"Liu et al., TACO, CVPR 2024, Table 2"
+"MobRecon, trained on DexYCB only",DexYCB,12.95,34.32,"Liu et al., TACO, CVPR 2024, Table 2"

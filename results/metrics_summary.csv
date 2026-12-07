@@ -1,0 +1,26 @@
+group,id,metric,unit,better,perfect,mean,ci95_low,ci95_high,median,n_clips,description
+Hand detection,hands_found,Hands found,%,higher,100,99.2,99.0,99.3,100.0,2241,Share of frames with a ground-truth hand in view where the hand is detected.
+Hand detection,wrong_side,Left/right swapped,%,lower,0,0.16,0.08,0.27,0.0,2241,Share of detected hands assigned the wrong side.
+Hand detection,kp2d_px,2D keypoint error,px,lower,0,37.2,36.1,38.3,33.8,2241,"Mean distance between predicted and true 2D hand joints, on 1920x1080 frames."
+3D hand pose,mpjpe,3D joint error (MPJPE),mm,lower,0,47.6,45.6,49.8,34.6,2241,"Mean 3D distance over 21 joints in camera coordinates, no alignment."
+3D hand pose,mpjpe_rr,Root-relative MPJPE (wrist aligned),mm,lower,0,22.2,21.9,22.5,21.0,2241,MPJPE after translating the prediction so the wrists coincide.
+3D hand pose,pa_mpjpe,PA-MPJPE (finger shape),mm,lower,0,9.3,9.2,9.3,9.1,2241,"MPJPE after Procrustes alignment (scale, rotation, translation removed)."
+3D hand pose,palm_dir,Palm direction error,deg,lower,0,14.1,13.9,14.4,13.3,2241,Angle between predicted and true palm normals.
+3D hand pose,depth_ratio,Hand distance ratio (ours / true),x,1.0,1,1.006,1.002,1.01,0.986,2241,Predicted camera-to-hand distance divided by the true distance.
+Hand motion,path_err,Trajectory error (knuckle),mm,lower,0,47.0,44.7,49.5,33.4,2241,Mean 3D distance between predicted and true knuckle centre along the clip.
+Hand motion,path_len,Path length error,%,lower,0,32.5,27.7,38.2,11.6,2241,Relative error of the total distance travelled by the hand.
+Hand motion,jitter,Jitter ratio (ours / true),x,1.0,1,1.5,1.38,1.64,1.06,2241,"Frame-to-frame change of speed, prediction divided by ground truth."
+Grasp timing,grip_found,Grasps found,%,higher,100,89.0,88.2,89.8,100.0,2241,Share of true grasp episodes (hand within 5 mm of the object mesh) matched by a predicted episode.
+Grasp timing,grip_start,Grasp start error,s,lower,0,0.26,0.24,0.27,0.15,2233,Absolute start-time error of matched grasps.
+Grasp timing,grip_end,Grasp end error,s,lower,0,0.31,0.29,0.33,0.15,2233,Absolute end-time error of matched grasps.
+Grasp timing,grip_tiou,Grasp temporal IoU,,higher,1,0.774,0.765,0.783,0.889,2241,Temporal IoU between true and predicted grasp periods (missed grasps count as 0).
+Grasp timing,hand_obj,Correct hand + correct object,%,higher,100,93.2,92.5,93.8,100.0,2241,Share of true holding frames where both the hand and the held object are identified correctly.
+Held object,obj_pos,Held-object position error,mm,lower,0,64.0,62.9,65.2,57.9,2235,3D distance between predicted and true object centre while held.
+Held object,obj_rot,Held-object rotation error,deg,lower,0,18.8,18.3,19.3,14.9,2235,Error of the object's rotation relative to the start of the grasp.
+Objects,box_recall,Box recall (IoU >= 0.5),%,higher,100,81.7,80.9,82.5,88.2,2241,"Share of objects in hand contact that have a predicted box with IoU >= 0.5, per frame."
+Objects,box_precision,Box precision,%,higher,100,73.2,72.5,74.0,77.5,2241,Share of predicted boxes that match a ground-truth object.
+Objects,mask_iou,Mask IoU,,higher,1,0.643,0.638,0.649,0.668,2241,IoU with the true visible mask for objects in hand contact; frames where the object is not tracked count as 0.
+Objects,mask_iou_tracked,Mask IoU (tracked frames),,higher,1,0.673,0.668,0.677,0.69,2239,Mask IoU over the frames where the object is tracked.
+Objects,ids_per_obj,Track IDs per object,,1.0,1,1.072,1.064,1.081,1.0,2232,Number of distinct track IDs given to one tracked object.
+Objects,id_swaps,ID switches per object,,lower,0,0.312,0.28,0.344,0.0,2232,Times an ID moves from one object to another.
+Objects,name_acc,Object name accuracy,%,higher,100,93.7,93.0,94.4,100.0,2239,Share of objects given the correct category name.

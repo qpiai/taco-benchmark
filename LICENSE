@@ -1,0 +1,11 @@
+Benchmark results, annotations, figures and documentation in this repository
+Copyright (c) 2026 QpiAI
+
+Licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).
+https://creativecommons.org/licenses/by/4.0/
+
+The example frames and videos in docs/images/examples.jpg, docs/images/hand_paths.gif,
+docs/examples/, docs/example_sources/ and docs/hand_paths/ are derived from the TACO dataset
+(Liu et al., CVPR 2024) and remain subject to the TACO dataset's own terms.
+
+This repository does not contain QpiAI Pro, the software and models that produced the annotations.
